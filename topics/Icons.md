@@ -38,6 +38,7 @@
 * [SVG symbol a Good Choice for Icons](http://css-tricks.com/svg-symbol-good-choice-icons/)
 * [SVG use with External Source](http://css-tricks.com/svg-use-external-source/)
 * [Useiconic](https://useiconic.com/guides/)
+* [Vecora Icons](https://vecoraicons.com/) - Vector icon library, 900+ zero-dependency pure SMIL animated SVG loaders, and free browser-based SVG tools ([GitHub](https://github.com/makkurt78/vecora-svg-loaders))
 * [theSVG](https://thesvg.org/) - A beautiful library of 4,000+ brand SVG logos with multiple variants and a free API
 * [VectorLogoZone](https://www.vectorlogo.zone/) - consistently formatted SVG logos
 ---
